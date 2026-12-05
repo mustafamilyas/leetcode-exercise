@@ -13,6 +13,6 @@ impl Solution {
                 stack.push(v);
             }
         }
-        stack.into_iter().collect()
+        stack.iter().collect()
     }
 }
